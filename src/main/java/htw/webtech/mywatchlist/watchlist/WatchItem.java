@@ -3,7 +3,7 @@ package htw.webtech.mywatchlist.watchlist;
 public class WatchItem {
     private Long id;
     private String title;
-    private String type; // e.g., "movie" or "series"
+    private String type; // "movie" oder "series"
     private boolean watched;
     private int rating; // 0-10
 
